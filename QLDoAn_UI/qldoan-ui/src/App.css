@@ -1,0 +1,77 @@
+body, html, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.layout-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hover hiệu ứng màu xanh */
+a.text-muted:hover,
+a.text-decoration-none:hover,
+.footer a:hover {
+  color: #4a90e2 !important;
+  text-decoration: none;
+}
+
+/* Icon hover */
+.bi:hover {
+  color: #4a90e2 !important;
+  cursor: pointer;
+}
+
+/* Hover logo header và footer */
+.qlda-logo span:hover,
+.footer-logo span:hover {
+  color: #357ABD !important;
+  text-decoration: none !important;
+}
+
+/* Hover transition mượt */
+.qlda-logo span,
+.footer-logo span,
+.navbar a,
+.footer a,
+.btn {
+  transition: all 0.2s ease-in-out;
+}
+.class-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.teacher-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.modal.fade.show {
+  display: flex !important;
+}
+
+
+.btn-link {
+  font-size: 0.9rem;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover,
+.carousel-control-prev:focus,
+.carousel-control-next:focus {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+.carousel-item {
+  transition: transform 1s ease-in-out; /* 👉 mượt hơn khi chuyển ảnh */
+}
+.carousel-item-next,
+.carousel-item-start,
+.carousel-item-prev,
+.carousel-item-end {
+  transition: transform 1.5s ease-in-out !important;
+}
+

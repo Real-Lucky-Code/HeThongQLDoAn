@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Socket.IO</title>
+  <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+  <h2>🔔 Thông báo realtime:</h2>
+  <div id="noti"></div>
+
+  <script>
+    const socket = io('http://localhost:3000');
+
+    socket.on('connect', () => {
+      console.log('🟢 Đã kết nối tới server:', socket.id);
+    });
+
+    socket.on('notify', (data) => {
+      const div = document.getElementById('noti');
+      div.innerHTML = `<p>${data.message}</p>`;
+      console.log('📥 Nhận được thông báo:', data.message);
+    });
+  </script>
+</body>
+</html>
